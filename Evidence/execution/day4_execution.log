@@ -1,0 +1,78 @@
+Execution Log: Day4/Day4_Conditional_Loop_Exercises.ipynb
+Executed (UTC): 2026-12-28 18:14:06 UTC
+Python: 3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]
+======================================================================
+
+--- Cell 3 [exec #1] ---
+=== Exercise 1: Positive, Negative, or Zero ===
+  Input:     25  ->  Output: Positive  (Expected: Positive)
+  Input:    -14  ->  Output: Negative  (Expected: Negative)
+  Input:      0  ->  Output: Zero      (Expected: Zero)
+  Input:   3.14  ->  Output: Positive  (Expected: Positive)
+  Input:   -0.0  ->  Output: Zero      (Expected: Zero)
+Status: ALL 5 TEST CASES PASSED
+
+--- Cell 6 [exec #2] ---
+=== Exercise 2: Even or Odd ===
+  Input:   42  ->  42 % 2 = 0  ->  Even  (Expected: Even)
+  Input:   17  ->  17 % 2 = 1  ->  Odd   (Expected: Odd)
+  Input:    0  ->  0 % 2 = 0  ->  Even  (Expected: Even)
+  Input:   -6  ->  -6 % 2 = 0  ->  Even  (Expected: Even)
+  Input:   -9  ->  -9 % 2 = 1  ->  Odd   (Expected: Odd)
+Status: ALL 5 TEST CASES PASSED
+
+--- Cell 9 [exec #3] ---
+=== Exercise 3: Largest of Three Numbers ===
+  Inputs: (12, 45, 29)  ->  Largest: 45  (Expected: 45)
+  Inputs: (-5, -2, -10)  ->  Largest: -2  (Expected: -2)
+  Inputs: (7, 7, 3)  ->  Largest: 7  (Expected: 7)
+  Inputs: (10, 10, 10)  ->  Largest: 10  (Expected: 10)
+  Inputs: (1.5, 1.55, 1.05)  ->  Largest: 1.55  (Expected: 1.55)
+Status: ALL 5 TEST CASES PASSED
+
+--- Cell 12 [exec #4] ---
+=== Exercise 4: Multiplication Table ===
+--- Multiplication Table of 7 (1 to 10) ---
+    7 x  1 =    7
+    7 x  2 =   14
+    7 x  3 =   21
+    7 x  4 =   28
+    7 x  5 =   35
+    7 x  6 =   42
+    7 x  7 =   49
+    7 x  8 =   56
+    7 x  9 =   63
+    7 x 10 =   70
+--- Multiplication Table of 0 (1 to 5) ---
+    0 x  1 =    0
+    0 x  2 =    0
+    0 x  3 =    0
+    0 x  4 =    0
+    0 x  5 =    0
+--- Multiplication Table of -4 (1 to 5) ---
+   -4 x  1 =   -4
+   -4 x  2 =   -8
+   -4 x  3 =  -12
+   -4 x  4 =  -16
+   -4 x  5 =  -20
+Status: ALL 3 TEST CASES PASSED
+
+--- Cell 15 [exec #5] ---
+=== Exercise 5: Sum of First N Natural Numbers ===
+  N =  10  ->  Loop Sum:   55  |  Gauss Formula:   55  (Expected: 55)
+  N =   1  ->  Loop Sum:    1  |  Gauss Formula:    1  (Expected: 1)
+  N =   0  ->  Loop Sum:    0  |  Gauss Formula:    0  (Expected: 0)
+  N = 100  ->  Loop Sum: 5050  |  Gauss Formula: 5050  (Expected: 5050)
+  N =  -5  ->  Properly raised ValueError: N must be a non-negative integer
+Status: ALL 5 TEST CASES (INCLUDING NEGATIVE INPUT CHECK) PASSED
+
+--- Cell 18 [exec #6] ---
+Exercise     Title                            Tests    Status
+--------------------------------------------------------------
+Exercise 1   Positive, Negative, or Zero      5        PASSED
+Exercise 2   Even or Odd                      5        PASSED
+Exercise 3   Largest of Three Numbers         5        PASSED
+Exercise 4   Multiplication Table             3        PASSED
+Exercise 5   Sum of First N Natural Numbers   5        PASSED
+--------------------------------------------------------------
+Total: 5/5 exercises executed | 23 test cases passed | 0 errors

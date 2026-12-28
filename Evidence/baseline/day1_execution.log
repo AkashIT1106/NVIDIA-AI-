@@ -1,0 +1,98 @@
+Execution Log: Day1/Day1_Baseline_Assessment.ipynb
+Executed (UTC): 2026-12-28 18:13:40 UTC
+Python: 3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]
+======================================================================
+
+--- Cell 4 [exec #1] ---
+After x = 10: int 10
+After x = 'NVIDIA': str NVIDIA
+[REF CHECK Q1] PASSED
+
+--- Cell 6 [exec #2] ---
+Caught expected error -> IndentationError: expected an indented block after 'if' statement on line 1
+[REF CHECK Q2] PASSED
+
+--- Cell 8 [exec #3] ---
+Valid identifiers:   ['_learning_rate', 'gpu_count']
+Invalid identifiers: ['2nd_model', 'class', 'data-set']
+      42 -> int
+    3.14 -> float
+    'AI' -> str
+    True -> bool
+[REF CHECK Q3] PASSED
+
+--- Cell 10 [exec #4] ---
+Modified list: [95, 90, 85]
+String immutability confirmed -> 'str' object does not support item assignment
+[REF CHECK Q4] PASSED
+
+--- Cell 12 [exec #5] ---
+  10 + 3 * 2 ** 2  = 22 (int)
+  17 / 5           = 3.4 (float)
+  17 // 5          = 3 (int)
+  17 % 5           = 2 (int)
+[REF CHECK Q5] PASSED
+
+--- Cell 14 [exec #6] ---
+count = 0, triggered = False
+[REF CHECK Q6] PASSED
+
+--- Cell 16 [exec #7] ---
+accuracy = 0.87 -> Good
+[REF CHECK Q7] PASSED
+
+--- Cell 18 [exec #8] ---
+  accuracy = 0.90 -> Excellent
+  accuracy = 0.80 -> Good
+  accuracy = 0.70 -> Needs Tuning
+  accuracy = 0.69 -> Retrain
+[REF CHECK Q8] PASSED
+
+--- Cell 20 [exec #9] ---
+Numbers: [2, 4, 6, 8, 10]
+Sum:     30
+[REF CHECK Q9] PASSED
+
+--- Cell 22 [exec #10] ---
+Loop output: [1, 2, 3, 4, 5]
+[REF CHECK Q10] PASSED
+
+--- Cell 24 [exec #11] ---
+Sequence:    [2, 6, 12, 20, 30, 42, 56]
+Differences: [4, 6, 8, 10, 12, 14]
+[REF CHECK Q11] PASSED
+
+--- Cell 26 [exec #12] ---
+can_train = True
+[REF CHECK Q12] PASSED
+
+--- Cell 28 [exec #13] ---
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+Accuracy -> mean: 87.50%, median: 89.95%, min: 78.2%, max: 93.0%
+Latency  -> mean: 53.17 ms, median: 31.00 ms, outlier: Run 5 (Large CNN, 185 ms)
+Saved sample dataset chart to: ..\Evidence\baseline\day1_sample_dataset_accuracy_vs_latency.png
+[Displayed PNG figure embedded in notebook]
+[REF CHECK Q13] PASSED
+
+--- Cell 30 [exec #14] ---
+Naive model accuracy:     98.0%
+Fraud detection recall:   0.0% (0/20 caught)
+[REF CHECK Q14] PASSED
+
+--- Cell 32 [exec #15] ---
+================================================================
+DAY 1 BASELINE ASSESSMENT — PERFORMANCE SUMMARY
+================================================================
+Reference Answer Key Code Checks : 14 / 14 PASSED (automated)
+Student Personal Baseline Score  : PENDING (0/14 self-graded)
+Status                           : Awaiting independent student responses.
+Note                             : No personal score has been fabricated.
+----------------------------------------------------------------
+  Python Fundamentals       : Pending
+  Variables & Data Types    : Pending
+  Operators & Expressions   : Pending
+  Conditional Statements    : Pending
+  Loops                     : Pending
+  Logical Reasoning         : Pending
+  Data Literacy             : Pending
+================================================================

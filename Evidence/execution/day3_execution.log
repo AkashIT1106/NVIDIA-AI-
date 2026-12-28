@@ -1,0 +1,122 @@
+Execution Log: Day3/Day3_Python_Fundamentals.ipynb
+Executed (UTC): 2026-12-28 18:13:49 UTC
+Python: 3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]
+======================================================================
+
+--- Cell 3 [exec #1] ---
+Before swap: a = 5, b = 12
+After swap:  a = 12, b = 5
+Program: NVIDIA AI Student Program | Challenge: 3 | Domain: 1 | Active: True
+Training config -> epochs=10, batch_size=32, lr=0.001
+
+--- Cell 5 [exec #2] ---
+Value                        Type         Is int or float?
+----------------------------------------------------------
+2026                         int          True
+98.6                         float        True
+TensorCore                   str          False
+True                         bool         False
+[1, 2, 3]                    list         False
+(10, 20)                     tuple        False
+{'framework': 'PyTorch'}     dict         False
+{1, 2, 3}                    set          False
+None                         NoneType     False
+
+--- Cell 7 [exec #3] ---
+int example: 4 x 24 GB = 96 GB
+float example: lr=0.0003, accuracy=94.25%
+str cleaned: 'Ai & Data Intelligence'
+str slice [0:9]: 'Ai & Data'
+str length: 22
+Truthiness check: [('0', False), ('1', True), ("''", False), ("'data'", True), ('[]', False), ('[1]', True), ('None', False), ('True', True), ('False', False)]
+
+--- Cell 9 [exec #4] ---
+Implicit: 7 (int) + 2.5 (float) = 9.5 (float)
+str -> int: 42 int
+str -> float: 3.14159 float
+int -> str: 100% str
+float -> int (truncates toward zero): 9 and -9
+int('3.14') raised ValueError: invalid literal for int() with base 10: '3.14'
+Safe conversion int(float('3.14')) -> 3
+
+--- Cell 11 [exec #5] ---
+a = 17, b = 5
+a + b  = 22
+a - b  = 12
+a * b  = 85
+a / b  = 3.4000
+a // b = 3
+a % b  = 2
+2 ** 8 = 256
+Without parentheses: 2 + 3 * 4   = 14
+With parentheses:    (2 + 3) * 4 = 20
+
+--- Cell 13 [exec #6] ---
+loss == target_loss: False
+loss != target_loss: True
+loss <  target_loss: True
+loss <= target_loss: True
+loss >  target_loss: False
+loss >= target_loss: False
+Is 0.80 <= accuracy <= 0.95? True
+
+--- Cell 15 [exec #7] ---
+A      B      A and B   A or B   not A
+--------------------------------------
+True   True   True      True     False
+True   False  False     True     False
+False  True   False     True     True
+False  False  False     False    True
+
+Ready to start experiment? True
+
+--- Cell 17 [exec #8] ---
+Akash
+20
+91.5
+
+Captured -> name='Akash' (str), age=20 (int), score=91.5 (float)
+
+--- Cell 19 [exec #9] ---
+NVIDIA | AI | Challenge | 3
+Loading... Done!
+
+Model     : ResNet-18
+Precision : 91.35%
+Latency   :  14.20 ms
+Epochs    : 025
+
++-------------------------------+
+| Model Summary Card            |
++-------------------------------+
+| Name      : ResNet-18         |
+| Precision :           91.35% |
+| Latency   :          14.20ms |
++-------------------------------+
+
+--- Cell 21 [exec #10] ---
+    0.0 °C  ->   32.0 °F
+   25.0 °C  ->   77.0 °F
+   37.0 °C  ->   98.6 °F
+  100.0 °C  ->  212.0 °F
+
+Model Evaluation: 462/500 correct | Accuracy = 92.40% | Error Rate = 7.60%
+
+Grade Classifier:
+  Score  95 -> Grade A+
+  Score  84 -> Grade A
+  Score  72 -> Grade B
+  Score  61 -> Grade C
+  Score  48 -> Grade D
+
+--- Cell 23 [exec #11] ---
+P1 -> sum=19, diff=11, prod=60, div=3.75, floor=3, rem=3
+P2 ->  -4: positive and even? False
+P2 ->   0: positive and even? False
+P2 ->   7: positive and even? False
+P2 ->  12: positive and even? True
+P3 -> Total training time: 9 min 36 sec (576s)
+P4 -> '  nvidia_ai_week1  ' -> 'NVIDIA AI WEEK1'
+P5 -> Simple Interest = 1500.00 | Total Amount = 11500.00
+
+[ALL 5 PRACTICE EXERCISES VERIFIED]
